@@ -540,7 +540,7 @@ form textarea { resize: vertical; min-height: 108px; }
   content: ''; position: absolute; top: -1px; left: 4%; right: 4%; height: 1px;
   background: linear-gradient(90deg, transparent, var(--gold-line) 15%, var(--gold) 50%, var(--gold-line) 85%, transparent);
 }
-.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: var(--space-8); padding-block: var(--space-16) var(--space-10); }
+.footer-grid { display: grid; grid-template-columns: 1.5fr repeat(4, 1fr); gap: var(--space-8); padding-block: var(--space-16) var(--space-10); }
 .f-brand p { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-4); max-width: 34ch; }
 .footer-brand { margin-bottom: 0; }
 .f-col h3 { font-size: var(--text-xs); letter-spacing: .16em; text-transform: uppercase; color: var(--color-faint); margin-bottom: var(--space-4); }
