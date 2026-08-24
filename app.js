@@ -78,6 +78,7 @@ const ICONS = {
   pin: '<path d="M12 21c4-4.7 6-7.9 6-10.5A6 6 0 0 0 6 10.5C6 13.1 8 16.3 12 21Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="10.3" r="2.3" stroke="currentColor" stroke-width="1.4"/>',
   tag: '<path d="M4 11.4V4.8h6.6L20 14.2 14.2 20 4 11.4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="8" cy="8" r="1.2" fill="currentColor"/>',
   phone: '<path d="M6.5 3.5h3l1.5 4-2 1.4a11 11 0 0 0 5.1 5.1l1.4-2 4 1.5v3c0 1-.8 1.8-1.8 1.7C11 17.7 6.3 13 5 8.1 4.8 6.6 5.5 3.5 6.5 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
+  whatsapp: '<path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.4-1.2A8.5 8.5 0 1 0 12 3.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.8 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.4c.1.2.1.4-.1.6l-.5.6c.5 1 1.3 1.8 2.3 2.3l.6-.5c.2-.2.4-.2.6-.1l1.4.6c.3.1.4.3.4.5v.5c0 .3-.1.5-.4.7-.4.3-1 .4-1.5.3-2.8-.7-5.1-3-5.8-5.8-.1-.5 0-1.1.3-1.5Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>',
   mail: '<rect x="3" y="5.5" width="18" height="13" rx="2.4" stroke="currentColor" stroke-width="1.5"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>',
   clock: '<circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.6V12l3.2 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>'
 };
@@ -410,7 +411,7 @@ ${aboutMini('short')}
         </div>
         <div class="btn-row">
           <a class="btn btn-primary" href="#/contact">Contact page</a>
-          <a class="btn btn-ghost" href="https://wa.me/${BIZ.wa}" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+          <a class="btn btn-ghost" href="https://wa.me/${BIZ.wa}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')} WhatsApp us</a>
         </div>
       </div>
     </div>
@@ -470,6 +471,38 @@ ${pageHead('About', 'About Us', 'A women\'s beauty parlour built on care, not sh
     <div class="card card-pad feat"><span class="ico">${icon('home')}</span><h3>Professional, welcoming environment</h3><p>Soft lighting, tidy stations, private treatment corners and a women-only setting so you can relax completely.</p></div>
     <div class="card card-pad feat"><span class="ico">${icon('sparkle')}</span><h3>Quality beauty services</h3><p>Proper technique, correct timings and trusted products — from a simple threading session to a full bridal look.</p></div>
     <div class="card card-pad feat"><span class="ico">${icon('heart')}</span><h3>Personalised care for women</h3><p>Bridal, post-partum, festival or everyday care — the plan is built around your skin, your hair and your calendar.</p></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="shell">
+    <div class="sec-head">
+      <span class="eyebrow">Your Visit, Thoughtfully Done</span>
+      <h2>Care that begins before the treatment</h2>
+      <p class="lead">Every appointment is a chance to understand what you need, choose what suits you and leave with simple guidance for the days that follow.</p>
+    </div>
+    <div class="grid g-2">
+      <div class="card card-pad" style="display:grid;gap:var(--space-3);align-content:start">
+        <span class="num">01</span>
+        <h3>Start with a consultation</h3>
+        <p class="muted">Tell us about your routine, concerns and the occasion. We will explain the options clearly before any product or service begins.</p>
+      </div>
+      <div class="card card-pad" style="display:grid;gap:var(--space-3);align-content:start">
+        <span class="num">02</span>
+        <h3>Work with your natural features</h3>
+        <p class="muted">Our recommendations respect your skin, hair texture, comfort and personal style, whether you want a subtle refresh or a complete event look.</p>
+      </div>
+      <div class="card card-pad" style="display:grid;gap:var(--space-3);align-content:start">
+        <span class="num">03</span>
+        <h3>Keep hygiene visible</h3>
+        <p class="muted">Tools are sanitised between clients, disposables are used where needed and product choices are made with sensitive skin in mind.</p>
+      </div>
+      <div class="card card-pad" style="display:grid;gap:var(--space-3);align-content:start">
+        <span class="num">04</span>
+        <h3>Leave with care you can continue</h3>
+        <p class="muted">We share realistic after-care suggestions so your hair, skin, nails or makeup finish continues to feel good at home.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -609,7 +642,7 @@ ${pageHead('Contact', 'Contact Us', 'Book an appointment or just ask us a questi
       <div class="info-row"><span class="ico">${icon('clock')}</span><div><h3>Working Hours</h3><address>${BIZ.hours}</address></div></div>
       <div class="btn-row" style="margin-top:var(--space-6)">
         <a class="btn btn-primary" href="tel:${BIZ.phoneRaw}">Call now</a>
-        <a class="btn btn-ghost" href="https://wa.me/${BIZ.wa}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="btn btn-ghost" href="https://wa.me/${BIZ.wa}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')} WhatsApp</a>
       </div>
     </div>
 
